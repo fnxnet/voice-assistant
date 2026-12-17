@@ -2,8 +2,8 @@
   "type": "micro",
   "wake_word": "Hej Janie",
   "author": "MK",
-  "website": "",
-  "model": "./hej_janie.tflite",
+  "website": "https://github.com/fnxnet/voice-assistant",
+  "model": "hej_janie.tflite",
   "trained_languages": ["pl"],
   "version": 2,
   "micro": {
