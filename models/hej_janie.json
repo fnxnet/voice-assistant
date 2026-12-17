@@ -11,5 +11,6 @@
     "sliding_window_size": 5,
     "feature_step_size": 10,
     "tensor_arena_size": 30000
+    "minimum_esphome_version": "2026.12.1"
   }
 }
