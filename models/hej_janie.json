@@ -3,7 +3,7 @@
   "wake_word": "Hej Janie",
   "author": "MK",
   "website": "",
-  "model": "./hej_janie.tflite",
+  "model": "hej_janie.tflite",
   "trained_languages": ["pl"],
   "version": 2,
   "micro": {
